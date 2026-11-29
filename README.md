@@ -1,3 +1,3 @@
 # TopoDA-SPN
 
-项目整理中，先上传[权重](./model)。
+The [model weights](./model) are now available. The rest of the project is being prepared for release.
